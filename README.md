@@ -1,4 +1,4 @@
-# 11月26日最新机场订阅 | 19.9M/S|2026年SSR节点/Clash节点/Singbox节点/V2ray节点/Shadowrocket节点免费节点地址链接分享  更新时间 2026-11-26 08:11:34
+# 12月3日最新机场订阅 | 19.1M/S|2026年Clash节点/V2ray节点/Singbox节点/Shadowrocket节点/SSR节点免费节点地址链接分享  更新时间 2026-12-03 10:24:06
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://clashdaily.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://clashdaily.github.io/uploads/2026/11/0-20261126.yaml
-- https://clashdaily.github.io/uploads/2026/11/1-20261126.yaml
-- https://clashdaily.github.io/uploads/2026/11/2-20261126.yaml
-- https://clashdaily.github.io/uploads/2026/11/3-20261126.yaml
-- https://clashdaily.github.io/uploads/2026/11/4-20261126.yaml
+- https://clashdaily.github.io/uploads/2026/12/0-20261203.yaml
+- https://clashdaily.github.io/uploads/2026/12/1-20261203.yaml
+- https://clashdaily.github.io/uploads/2026/12/2-20261203.yaml
+- https://clashdaily.github.io/uploads/2026/12/3-20261203.yaml
+- https://clashdaily.github.io/uploads/2026/12/4-20261203.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://clashdaily.github.io/uploads/2026/11/0-20261126.txt
-- https://clashdaily.github.io/uploads/2026/11/1-20261126.txt
-- https://clashdaily.github.io/uploads/2026/11/2-20261126.txt
-- https://clashdaily.github.io/uploads/2026/11/3-20261126.txt
-- https://clashdaily.github.io/uploads/2026/11/4-20261126.txt
+- https://clashdaily.github.io/uploads/2026/12/0-20261203.txt
+- https://clashdaily.github.io/uploads/2026/12/1-20261203.txt
+- https://clashdaily.github.io/uploads/2026/12/2-20261203.txt
+- https://clashdaily.github.io/uploads/2026/12/3-20261203.txt
+- https://clashdaily.github.io/uploads/2026/12/4-20261203.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://clashdaily.github.io/uploads/2026/11/20261126.json
+- https://clashdaily.github.io/uploads/2026/12/20261203.json
 
 ## 更多Clash节点订阅 ：
 
